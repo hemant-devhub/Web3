@@ -1,0 +1,5 @@
+service : {
+  currentBalance: () -> (nat) query;
+  topUp: (nat) -> () oneway;
+  withdrawl: (nat) -> () oneway;
+}
